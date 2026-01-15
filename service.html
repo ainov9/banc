@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e4ebee;
+            color: #333;
+            margin: 20px;
+        }
+
+        h1 {
+            color: #003366;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        div {
+            border: 2px solid #000000;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            background-color: #cbcbd8;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        /* --- FORMULAIRE --- */
+        .contact-form-card.formulaire-container {
+            border: 3px solid #003366;
+            background-color: #ffffff;
+            padding: 25px 2%;
+            border-radius: 20px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            margin: 40px auto;
+        }
+
+        .input-text, .textarea-message {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .submit-btn.btn-envoyer {
+            background-color: #003366;
+            color: #ffffff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s, transform 0.6s;
+        }
+
+        .submit-btn.btn-envoyer:hover {
+            background-color: #bdc1c5;
+            transform: scale(1.05);
+        }
+
+        /* ------------------------------
+           🌙 FOOTER MODERNE
+        ------------------------------- */
+       /* --- Footer simple et professionnel --- */
+footer {
+    background-color: #1f1f1f;
+    color: #230443;
+    padding: 30px 20px;
+    margin-top: 40px;
+    margin: left -450px;
+    margin-right:-450px ;
+    margin-bottom:-32px ;
+    border-radius: 15px;
+    text-align: center;
+    height: 40%;
+    width: 100%;
+   
+}
+.cntc {
+    margin: 5px 0;
+    font-size: 1em;
+    
+    
+
+
+}
+.ff{
+    text-align: center;
+    background-color: #230443;
+    color: white;
+    }
+    .serv{
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        margin-top: 30px;
+        margin-bottom: 30px;;
+}
+ #oc, #det {
+    border :2px solid #060707;
+    background-color: #003366;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 1.2em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.2s;
+        }
+ #fis {
+    border: 2px solid #060707;
+    background-color: #003366;
+    color: white;
+   padding: 15 px 30px;
+   padding-top: 12px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 1.2em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.2s;
+        }
+    #oc:hover, #fis:hover, #det:hover {
+    background-color: #07be9a;
+    transform: translateY(-3px);
+    transform: scale(1.02);
+        }
+
+
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- SECTION SERVICE -->
+    <div>
+        <h1>Service Page</h1>
+        <p>Welcome to the services page of TaysirCash. Here we offer a variety of financial solutions to meet your needs.</p>
+    </div>
+    <span class="serv">
+        <a href="entr.html" id="fis"><pre>financement des startups</pre></a>
+        <a href="ouvrire.jsx" id="oc"><pre>ouvrire un compte</pre></a>
+        <a href="det.html" id="det"><pre>    details     </pre></a>
+
+    </span>
+
+    <!-- SECTION FORMULAIRE -->
+    <div class="contact-form-card formulaire-container">
+        <h2 class="form-title">Envoyez-Nous un Message</h2>
+
+        <form action="#" method="POST" class="formulaire-contact">
+
+            <label for="name" class="label-input">Votre Nom</label><br>
+            <input type="text" id="name" name="name" class="input-text" placeholder="Entrez votre nom complet" required><br>
+
+            <label for="email" class="label-input">Votre Email</label><br>
+            <input type="email" id="email" name="email" class="input-text" placeholder="exemple@domaine.com" required><br>
+
+            <label for="subject" class="label-input">Objet</label><br>
+            <input type="text" id="subject" name="subject" class="input-text" placeholder="Sujet de votre demande" required><br>
+
+            <label for="message" class="label-input">Message</label><br>
+            <textarea id="message" name="message" class="textarea-message" placeholder="Écrivez votre message ici..." required></textarea><br>
+
+            <button type="submit" class="submit-btn btn-envoyer">Envoyer le Message</button>
+        </form>
+    </div>
+
+    <!-- FOOTER MODERNE -->
+    <footer class="footer-site">
+        <div class="ff" >
+
+            <p class="footer-copy">&copy; 2024 TaysirCash. Tous droits réservés.</p>
+
+            <p class="cntc" type="number">📞+212 565491345</p>
+            <p class="cntc" type="email">📧contact@taysircash.com</p>
+            <p class="cntc" type="avenue">📍avenue des Champs-Élysées paris 13</p>
+        </div>
+
+           
+    </footer>
+
+</body>
+</html>

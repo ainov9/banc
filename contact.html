@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez TaysirCash</title>
+    <style>
+        /* ======================================= */
+        /* === 1. STYLES DE BASE ET MISE EN PAGE === */
+        /* ======================================= */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #2c3e50; /* Fond sombre cohérent */
+            color: #ecf0f1; /* Texte clair */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            width: 100%;
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+
+        header h1 {
+            color: #3498db; /* Bleu vif pour le titre */
+            font-size: 2.5em;
+        }
+
+        /* Conteneur principal du contenu de contact */
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            width: 90%;
+            max-width: 1200px;
+            padding: 20px;
+            margin-bottom: 40px;
+        }
+
+        /* ======================================= */
+        /* === 2. STYLES DU FORMULAIRE === */
+        /* ======================================= */
+        .contact-form-card {
+            background-color: #34495e; /* Fond du formulaire */
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            flex: 1 1 400px; /* Base de 400px, flexible */
+            min-width: 300px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: #ecf0f1;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #7f8c8d;
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            font-size: 1em;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            resize: vertical; /* Permet de redimensionner le textarea verticalement */
+        }
+
+        input:focus, textarea:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.5);
+            outline: none;
+        }
+
+        textarea {
+            min-height: 150px;
+        }
+
+        /* Bouton de soumission */
+        .submit-btn {
+            background-color: #3498db;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-top: 25px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .submit-btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        /* ======================================= */
+        /* === 3. STYLES INFOS DE CONTACT === */
+        /* ======================================= */
+        .contact-info-card {
+            background-color: #34495e;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            flex: 1 1 300px; /* Base plus petite */
+            min-width: 300px;
+        }
+
+        .contact-info-card h2 {
+            color: #3498db;
+            margin-top: 0;
+            border-bottom: 2px solid #5d758f;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .info-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #ecf0f1;
+        }
+
+        .info-item a {
+            color: #ecf0f1;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .info-item a:hover {
+            color: #3498db;
+        }
+        
+        /* Simuler les icônes avec des emojis (pour un code pur HTML/CSS) */
+        .icon {
+            font-size: 1.5em;
+            color: #3498db;
+        }
+
+        /* ======================================= */
+        /* === 4. FOOTER (Optionnel) === */
+        /* ======================================= */
+        footer {
+            width: 100%;
+            text-align: center;
+            padding: 15px;
+            background-color: #222;
+            color: #ccc;
+            margin-top: auto; /* Pousser le footer vers le bas */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contactez l'équipe TaysirCash</h1>
+        <p>Nous sommes là pour répondre à toutes vos questions financières.</p>
+    </header>
+
+    <div class="contact-container">
+        
+        <div class="contact-info-card">
+            <h2>Informations Utiles</h2>
+            
+            <div class="info-item">
+                <span class="icon">📍</span>
+                <div>
+                    <strong>Adresse</strong>
+                    <span>123 Rue de la Finance, 75001 Paris, France</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">📞</span>
+                <div>
+                    <strong>Téléphone</strong>
+                    <a href="tel:+33123456789">+33 1 23 45 67 89</a>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">📧</span>
+                <div>
+                    <strong>Email</strong>
+                    <a href="mailto:contact@taysircash.com">contact@taysircash.com</a>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">⏰</span>
+                <div>
+                    <strong>Horaires</strong>
+                    <span>Lun - Ven : 9h00 - 18h00 (GMT+1)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-card">
+            <h2>Envoyez-Nous un Message</h2>
+            <form action="#" method="POST">
+                
+                <label for="name">Votre Nom</label>
+                <input type="text" id="name" name="name" placeholder="Entrez votre nom complet" required>
+                
+                <label for="email">Votre Email</label>
+                <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required>
+                
+                <label for="subject">Objet</label>
+                <input type="text" id="subject" name="subject" placeholder="Sujet de votre demande" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Écrivez votre message ici..." required></textarea>
+
+                <button type="submit" class="submit-btn">Envoyer le Message</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 TaysirCash. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

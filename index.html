@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaysirCash - Solutions Financières</title>
+    <style>
+        /* ================================================= */
+        /* === 1. STYLES DE BASE & TYPOGRAPHIE === */
+        /* ================================================= */
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Police moderne */
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8; /* Fond très clair */
+            color: #333;
+        }
+
+        /* ================================================= */
+        /* === 2. NAVIGATION BAR === */
+        /* ================================================= */
+        .nav-list {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: #003366; /* Bleu marine élégant */
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-list li {
+            margin: 0;
+        }
+
+        .nav-link {
+            display: block;
+            color: white;
+            padding: 18px 25px;
+            text-decoration: none;
+            font-size: 1em;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            border-radius: 0; /* Style flat */
+        }
+
+        .current-page {
+            background-color: #004488; /* Bleu légèrement plus foncé pour l'actif */
+        }
+
+        .nav-link:hover:not(.current-page) {
+            background-color: #00cc66; /* Vert d'accentuation au survol */
+            color: #003366;
+        }
+
+        /* ================================================= */
+        /* === 3. MAIN CONTENT (HERO SECTION) === */
+        /* ================================================= */
+        main {
+            position: relative;
+            height: 85vh; /* Très grand pour un effet "Hero" */
+            margin-bottom: 0; /* Retiré l'espace pour le footer */
+            display: flex; /* Utilisation de flexbox pour centrer le contenu */
+            align-items: center; /* Centrage vertical */
+            justify-content: center; /* Centrage horizontal */
+
+            /* Styles de l'image de fond */
+            background-image: url('copy.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden; 
+        }
+
+        /* Surcouche (Overlay) */
+        main::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Surcouche semi-transparente pour le contraste (bleu marine avec 60% d'opacité) */
+            background-color: rgba(0, 51, 102, 0.6); 
+            z-index: 1;
+        }
+
+        /* Conteneur du Texte et Bouton */
+        .main-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 30px;
+            max-width: 800px;
+        }
+
+        .main-content h1 {
+            color: white;
+            font-size: 4em; /* Titre très grand */
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-shadow: 0 3px 5px rgba(0, 0, 0, 0.5); /* Ombre légère */
+        }
+        
+        .main-content p {
+            font-size: 1.5em;
+            color: #e0e0e0; /* Gris clair */
+            margin-bottom: 40px;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Bouton d'Appel à l'Action (CTA) */
+        .cta-button {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: #00cc66; /* Vert d'accentuation */
+            color: #003366;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 50px; /* Bouton arrondi */
+            transition: background-color 0.3s, transform 0.2s;
+            box-shadow: 0 4px 15px rgba(0, 204, 102, 0.4);
+        }
+
+        .cta-button:hover {
+            background-color: #1bd77c; /* Vert plus foncé au survol */
+            transform: translateY(-2px) scale(1.05); /* Petit effet de soulèvement */
+        }
+
+        /* ================================================= */
+        /* === 4. FOOTER === */
+        /* ================================================= */
+        footer {
+            border-top: 1px solid #444;
+            padding-top: 50px;
+            height: 60px;
+            width: 100%;
+            text-align: center;
+            padding: 15px;
+            background-color: #222; /* Noir plus doux */
+            color: #ccc;
+            /* Le footer n'est plus fixe, il suit le contenu principal */
+            position: static; 
+            width: 100%;
+            margin-top: auto; /* Aide à pousser le footer en bas si le contenu est court */
+            box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2);
+            height: 40%;
+        }
+        .cnt {
+            margin: 5px 0;
+           
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #222;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav id="navi">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link current-page">Accueil</a></li> 
+                <li><a href="prop.html" class="nav-link">À Propos</a></li>
+                <li><a href="service.html" class="nav-link">Services</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="main-content">
+            <h1>Bienvenue chez TaysirCash</h1>
+            <p>Votre partenaire de confiance pour des solutions financières rapides, sécurisées et adaptées à vos besoins.</p>
+            <a href="service.html" class="cta-button">Découvrez Nos Services</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 TaysirCash. Tous droits réservés.</p>
+         <p class="cnt" type="number">📞+212 565491345</p>
+            <p class="cnt" type="email"> 📧contact@taysircash.com</p>
+            <p class="cnt" type="avenue">📍avenue des Champs-Élysées paris 13</p>
+            
+    </footer>
+</body>
+</html>
